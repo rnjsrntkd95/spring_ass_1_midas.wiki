@@ -5,7 +5,7 @@
 4. 검색 동적쿼리 -> querydsl
 5. 엔티티 반환 값 Optional getOrElse();
 6. ~~application.properties -> yml 변경 해보기~~
-7. 필드 주입 , 생성자 주입 등 차이 비교 및 변경
+7. ~~필드 주입 , 생성자 주입 등 차이 비교 및 변경~~
 ## 추가 학습 주제
 - ~~빌더 패턴 직접 구현해보기~~
 - 권한 Enum과 Principal
