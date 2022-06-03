@@ -7,7 +7,7 @@
 6. application.properties -> yml 변경 해보기
 7. 필드 주입 , 생성자 주입 등 차이 비교 및 변경
 ## 추가 학습 주제
-- 빌더 패턴 직접 구현해보기
+- ~~빌더 패턴 직접 구현해보기~~
 - 권한 Enum과 Principal
 - 리플렉션
 - java8 스트림
