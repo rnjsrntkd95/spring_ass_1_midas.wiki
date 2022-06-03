@@ -9,5 +9,7 @@
 ## 추가 학습 주제
 - ~~빌더 패턴 직접 구현해보기~~
 - 권한 Enum과 Principal
+- principal에 데이터 필드 추가하기 (like.nickname)
+- Role, Authority 차이점
 - 리플렉션
 - java8 스트림
