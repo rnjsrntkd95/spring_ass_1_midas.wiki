@@ -1,7 +1,7 @@
 ## 리팩토링 계획 사항
 1. ~~@Requiredargsconstructor 생성자 인젝션~~
 2. @NoArgsConstructor(access = AccessLevel.PROTECTED) 생성자 제한
-3. 관련 메소드들(생성, 수정 등...)을 엔티티or DTO 안에 메소드로 넣는 이유(응집성, 수정 시 편함, 도메인 모델 패턴)
+3. ~~관련 메소드들(생성, 수정 등...)을 엔티티or DTO 안에 메소드로 넣는 이유(응집성, 수정 시 편함, 도메인 모델 패턴)~~
 4. 검색 동적쿼리 -> querydsl
 5. 엔티티 반환 값 Optional getOrElse();
 6. ~~application.properties -> yml 변경 해보기~~
