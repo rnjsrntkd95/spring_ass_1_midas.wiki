@@ -14,4 +14,5 @@
 
 - principal에 데이터 필드 추가하기 (like.nickname)
 - Role, Authority 차이점
+
 -> 커스텀 UserDetails 구현하기
